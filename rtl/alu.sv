@@ -6,3 +6,5 @@ module alu (
     assign c = a + b;
 
 endmodule
+
+// test 2
