@@ -1,7 +1,8 @@
 # compile verilog/system verilog design source files
 sv xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
-"../../../../../rtl/alu.sv" \
-"../../../../../rtl_tb/alu_tb.sv" \
+"../../../../../rtl/instructionmem.sv" \
+"../../../../../rtl/pc.sv" \
+"../../../../../rtl_tb/fetch_tb.sv" \
 
 # compile glbl module
 verilog xil_defaultlib "glbl.v"
