@@ -1,0 +1,273 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-jul-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec  5 16:49:38 2026
+# Process ID         : 29356
+# Current directory  : C:/Users/siddh/rv321_processor/vivado/vivado.runs/synth_1
+# Command line       : vivado.exe -log basys3_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source basys3_top.tcl
+# Log file           : C:/Users/siddh/rv321_processor/vivado/vivado.runs/synth_1/basys3_top.vds
+# Journal file       : C:/Users/siddh/rv321_processor/vivado/vivado.runs/synth_1\vivado.jou
+# Running On         : Sidd
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 9 275HX
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 24
+# Host memory        : 33752 MB
+# Swap memory        : 3087 MB
+# Total Virtual      : 36840 MB
+# Available Virtual  : 10475 MB
+#-----------------------------------------------------------
+source basys3_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 594.566 ; gain = 268.305
+Command: synth_design -top basys3_top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3688
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1354.957 ; gain = 579.371
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'basys3_top' [C:/Users/siddh/rv321_processor/rtl/basys3_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'alu' [C:/Users/siddh/rv321_processor/rtl/alu.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [C:/Users/siddh/rv321_processor/rtl/alu.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'basys3_top' (0#1) [C:/Users/siddh/rv321_processor/rtl/basys3_top.sv:2]
+WARNING: [Synth 8-7129] Port clk in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btnC in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[15] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[14] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[13] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[12] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[11] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[10] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[9] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[8] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[7] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[6] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[5] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[4] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[3] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module basys3_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1474.078 ; gain = 698.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1474.078 ; gain = 698.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1474.078 ; gain = 698.492
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1474.078 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/siddh/rv321_processor/fpga/basys3.xdc]
+Finished Parsing XDC File [C:/Users/siddh/rv321_processor/fpga/basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/siddh/rv321_processor/fpga/basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/basys3_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/basys3_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1506.285 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1506.957 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1506.957 ; gain = 731.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1506.957 ; gain = 731.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1506.957 ; gain = 731.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1506.957 ; gain = 731.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design basys3_top has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[13] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[12] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[11] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[10] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[9] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[8] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[7] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[6] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[5] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[4] driven by constant 0
+WARNING: [Synth 8-3917] design basys3_top has port led[3] driven by constant 1
+WARNING: [Synth 8-3917] design basys3_top has port led[2] driven by constant 1
+WARNING: [Synth 8-3917] design basys3_top has port led[1] driven by constant 1
+WARNING: [Synth 8-3917] design basys3_top has port led[0] driven by constant 1
+WARNING: [Synth 8-7129] Port clk in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btnC in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[15] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[14] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[13] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[12] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[11] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[10] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[9] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[8] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[7] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[6] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[5] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[4] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[3] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module basys3_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module basys3_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1513.297 ; gain = 737.711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1683.625 ; gain = 908.039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1683.625 ; gain = 908.039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1693.180 ; gain = 917.594
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |OBUF |    16|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 34 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:27 . Memory (MB): peak = 1969.387 ; gain = 1160.922
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1969.387 ; gain = 1193.801
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1978.543 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1982.180 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5676b02e
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+18 Infos, 52 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:36 . Memory (MB): peak = 1982.180 ; gain = 1387.613
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1982.180 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/siddh/rv321_processor/vivado/vivado.runs/synth_1/basys3_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file basys3_top_utilization_synth.rpt -pb basys3_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 16:50:23 2026...
