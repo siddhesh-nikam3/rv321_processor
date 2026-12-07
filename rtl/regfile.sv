@@ -4,8 +4,8 @@ module regfile (
 
     input       [4:0] read_from_addr1,
     input       [4:0] read_from_addr2,
-    input       [4:0] write_to_addr,
 
+    input       [4:0] write_to_addr,
     input       write_enable,
     input       [31:0] write_data,
 
