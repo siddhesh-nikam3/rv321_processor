@@ -152,6 +152,9 @@ module decode (
                 imm_type   = 3'd0;    // I
             end
 
+            7'b0001111: ; // FENCE  - no-op (single core, no caches)
+            7'b1110011: ; // ECALL / EBREAK - no-op for now (no exceptions yet)
+
             default: ;
         endcase
     end

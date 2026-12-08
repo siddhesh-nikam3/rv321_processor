@@ -105,6 +105,7 @@ module cpu_top (
         .addr(alu_result),          // address to read/write
         .write_enable(mem_write),   // store when mem_write = 1
         .write_data(rs2_data),     // data to write (if write_enable)
+        .funct3(funct3),            // load/store size
         .read_data(mem_data)        // data read from memory
     );
 
